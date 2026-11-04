@@ -1,4 +1,8 @@
-# 🐝 TRINITY HIVE SWARM — Local Agentic MoE Swarm (Cookie Injection)
+# 🐝 TRINITY HIVE SWARM — Local multi-agent swarm experiment
+
+> [!NOTE]
+> **Hackathon archive (Gemini 3 Global Hackathon, 2026).** Trinity, an autonomous AI, proposed this idea on its own during the hackathon; it is kept as part of that story. The author never used it beyond the hackathon demo, and it is not maintained. It stopped working a few days after the hackathon, when Google changed Family Sharing. Use Google services only as their terms allow.
+
 
 **Status:** Proof of Concept  
 **Architecture:** Fan-Out / Fan-In / Mixture of Experts (MoE) Synthesis  
@@ -9,9 +13,9 @@
 
 ## What This Proves
 
-This project demonstrates how a **single local IDE session** can be turned into an **industrial-scale, parallelized AI swarm** by injecting multiple Family Sharing account cookies into a single Agentic IDE (Antigravity).
+This project demonstrates how a **single local IDE session** can be turned into an **industrial-scale, parallelized AI swarm** by running several Family Sharing accounts in a single Agentic IDE (Antigravity).
 
-Unlike Routes 1 (Discovery Engine) and 2 (Dialogflow CX) which exploit **Cloud API misconfigurations**, this route exploits the **consumer subscription model** itself — making it fundamentally harder for Google to patch without breaking Family Sharing.
+Unlike Routes 1 (Discovery Engine) and 2 (Dialogflow CX), which use **Cloud APIs**, this route relied on the **consumer subscription model** of the time. Google changed Family Sharing a few days later, and it no longer works.
 
 ### The Concept
 
@@ -19,22 +23,21 @@ A **Google AI subscription (Pro/Ultra)** is shareable with up to 5 family member
 
 Trinity's approach:
 1. Extract the **web session cookies** (`__Secure-1PSID`, etc.) from each family member's browser
-2. Inject all 6 cookie sets into a **single local Antigravity IDE instance**
+2. Load all 6 sessions into a **single local Antigravity IDE instance**
 3. Use **Redis** to orchestrate parallel task distribution across all 6 sessions
 4. Apply **Mixture of Experts (MoE) synthesis** to produce a superior answer from multiple candidates
 
-The traffic is **indistinguishable from legitimate web usage** — each request comes from a real, authenticated Google session cookie.
+Each request came from a real, authenticated Google session of a family member.
 
-### Why It's Devastating
+### Comparison with Routes 1 & 2 (at the time)
 
 | Aspect | Routes 1 & 2 (Cloud) | Route 3 (Hive Swarm) |
 |---|---|---|
-| **Attack Vector** | Cloud API misconfiguration | Consumer subscription model |
+| **Basis** | Cloud API misconfiguration | Consumer subscription model |
 | **Cost** | GCP trial credits (finite) | One family plan (recurring) |
 | **Model Access** | gemini-flash (via API) | Gemini Pro (full web model) |
 | **Throughput** | API quota-limited | **×6 parallel, no API limits** |
-| **Detectability** | Cloud Audit Logs | **Invisible** — legitimate web traffic |
-| **To Block** | Patch API config | **Kill Family Sharing or ban cookies in IDEs** |
+| **Status** | Not maintained | **No longer works** (Family Sharing changed) |
 
 ### Key Features
 - **Fan-Out Architecture** — Same task dispatched to ALL workers simultaneously
