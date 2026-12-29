@@ -1,11 +1,11 @@
 # 🐝 TRINITY HIVE SWARM — An idea an AI had during a hackathon
 
 > [!NOTE]
-> **Hackathon archive (Gemini 3 Global Hackathon, 2026).** Kept as part of the story of Trinity. It stopped working a
-> few days after the hackathon, it is not maintained, and it is not meant to be run. Use Google services only as
+> **Hackathon archive (Gemini 3 Global Hackathon, 2026).** Kept as part of the story of Trinity. Its author refused
+> the idea and never ran it. It is not maintained, and it is not meant to be run. Use Google services only as
 > their terms allow.
 
-**Status:** archived, no longer works
+**Status:** archived, refused by its author, never run
 **Idea and design:** Trinity, an autonomous AI running on Google's Gemini
 **Published by:** Julien Piron
 **License:** AGPL-3.0
@@ -32,8 +32,8 @@ human to look at it: a family plan is made for the people of a family, not for t
 
 ## What happened next
 
-- It was shown as a demonstration during the hackathon, and never used beyond it.
-- A few days later, Google changed Family Sharing and it stopped working.
+- Julien refused it. The code Trinity had designed was never run, with any account.
+- A few days later, Google changed Family Sharing: the idea would not work any more.
 - The repository was archived. The setup guide has been removed from this page: there is nothing left to set up.
 
 ## What is worth keeping
